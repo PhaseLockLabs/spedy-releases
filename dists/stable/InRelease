@@ -5,48 +5,48 @@ Acquire-By-Hash: yes
 Architectures: amd64 arm64
 Codename: stable
 Components: main
-Date: Thu, 09 Jul 2026 05:59:28 +0000
+Date: Thu, 09 Jul 2026 06:30:38 +0000
 Description: SPEdy spedyctl apt repository
 Label: spedy-releases
 Origin: Phase Lock Labs
 Suite: stable
 MD5Sum:
- b564b90e8fa09d738883bcb733b1ba56              223 Release
- 9a0a078b9c6e3b351fd67f72dbbf4eac             3370 main/binary-amd64/Packages
- d9149ecf09d01e7dde615079aca23773             1581 main/binary-amd64/Packages.gz
- 83eb67997d067aef1dd7114c472a22f4             3370 main/binary-arm64/Packages
- 5d150e9fc44643fe4deabe81d6123085             1581 main/binary-arm64/Packages.gz
+ 82e930d898759f81b3aee7af3e8332ec              223 Release
+ ac851ca155ad72ec0e7fd603a1ffb67a             3370 main/binary-amd64/Packages
+ dec40ed67692d772d0b5e5a2946b9727             1585 main/binary-amd64/Packages.gz
+ a1ba7ffcee2077a247f8ee542a602e56             3370 main/binary-arm64/Packages
+ f56b748086178a4cb969c67874cb0083             1583 main/binary-arm64/Packages.gz
 SHA1:
- dcabbe32c8519fa03b4c6c8e91203e22cf1c4fb4              223 Release
- d68c4a4293cd5de1d4c72921682fd684aaede3bc             3370 main/binary-amd64/Packages
- 66b1ccb3f391d2690c6f0dba09d8daff303c9f9d             1581 main/binary-amd64/Packages.gz
- 798ef236f389140f14293e8be84ab7f68ffbbffd             3370 main/binary-arm64/Packages
- 869b6a3f5696aa621e9b2e80fe7ca06318bca2b1             1581 main/binary-arm64/Packages.gz
+ 36eb5668a3de2a180d6ff215c9de775cb392be1e              223 Release
+ ec699eacc11f0282a554e6328ebb7b5743a6801a             3370 main/binary-amd64/Packages
+ 25e38a4dcb1acaacbcf84ace9ab7a1e5fa86c430             1585 main/binary-amd64/Packages.gz
+ 01dd6fbb9d4ae8928c91ee4d91e2d2e7bee353e7             3370 main/binary-arm64/Packages
+ 5f9e0a8641a69b91d3c11073f2e7ee11387a337a             1583 main/binary-arm64/Packages.gz
 SHA256:
- 825eb0b1d6d29a909d6e8c55de562dc9c664c317760a7516edcbe194bf20164b              223 Release
- 6b2753f817718b3b7293b5eb40cfe72600acb62454b499f558aaaa8357841ea9             3370 main/binary-amd64/Packages
- b71cfd4ee3067b3d81419a8194ab7b4c5e014c6411d2732d1f20487ee08a44ea             1581 main/binary-amd64/Packages.gz
- 97246417ae85710edc1830b20fb06f0f8206baf112abbe0247305e169e0762d8             3370 main/binary-arm64/Packages
- 7404a64b44b902b992cac30ac3bf5d2a64b24ed225b58a34983653b33afa8545             1581 main/binary-arm64/Packages.gz
+ deaf97680152c17528afba78ac0096cd5e14a52e33c8e299476bc5d7a2a47e8d              223 Release
+ 39249ab5d0f5d7f14f2c74b0d448a35c6070b687d0c01d02f7238e73a5391de9             3370 main/binary-amd64/Packages
+ f2c2943aa256e331521a506cf3f6feb1be6fdca035f93a1b85c34731a4695222             1585 main/binary-amd64/Packages.gz
+ 031e9705567dcf6b0578be24ffd16f0d8c3efd98355d493e915cce94b53aff00             3370 main/binary-arm64/Packages
+ f32be2c0d96892bc3838e2dc8735065a0941e1207d4c0bbc83c216321798056a             1583 main/binary-arm64/Packages.gz
 SHA512:
- a210bf1d2962bddbf16b7de2b08a8e067fb41f82f4b1e15e5322b391988e38fc7de2e8a8a534bdab7a16f4062ad8f94deef97359d06e6e6e25e54d88110fd951              223 Release
- effac49596e35556c543e034e8f2aa68f0899904ba08cf7a917c472da8ba2d41c0a44a734f758d406b628b22c31122db5fa505a64548dc1f4e63c704cbf1bb6d             3370 main/binary-amd64/Packages
- a469ff8888a990b5169553896e7915b2050c5173ba6ebe29963c7119cd6375dbec06e943ac4f2a142c719f058b504846b8fef0afcaaa01f959b3bd3e8205fdc2             1581 main/binary-amd64/Packages.gz
- afbbbbd093f759871efe6403b7fcf9ceee8f0fac3d54536bf712d8c7b09e51264bf918e76b43871fdfdadd21ac77681ee998808721b82415cbefec3ee8ed5cd4             3370 main/binary-arm64/Packages
- 14bd90e801fbe5480732a63d172d6c9cd687462acc8ece9923d7ea2ea2633f35d52da2ffba40a05dfb80b7fbfe11d6f9c056bb04d11358eef025dcd43992e98e             1581 main/binary-arm64/Packages.gz
+ b03ccfeb666f8c7370349132024bcd58fe96e1ce464c89849bac8f8d513f9b2a82e942bdefd96da74116227b6b3eabf3f3183fd5e3236ed91d1dba365d988018              223 Release
+ d031debcf8507bc5fc0b3fc065870ad8103f4d32b8ae769164a5db4e6a0f45748960f275e73759c91716b21f5397eefd93dca65f46e2e9a2d74fe76aa4ab65b0             3370 main/binary-amd64/Packages
+ d71f0d2c8f46143623becc33219b2c28a733f70ec2dce687fe8f808339c5b62af3b98c9b9f5e8b18ac43b4277c56896f105d9a2b7bc2a32bd5eb6ed8ac91cfb1             1585 main/binary-amd64/Packages.gz
+ 8b6cb8fbe254fa9179bde9d4690c9547ab01aacaa426cf6c68e91f71287b99646f4f091ea1a2119913d42a3aec2c58b59deb8a852bb5875cb0291daba5e1ce94             3370 main/binary-arm64/Packages
+ 99b0fe94f7728a97c358f5cbc7e818cc5d213085308c63db49d48be855fc324d0bc17ee667fd6b3658a74d89db5ab90b87a456d3edeb63026d5641d0cfd2d240             1583 main/binary-arm64/Packages.gz
 -----BEGIN PGP SIGNATURE-----
 
-iQIzBAEBCgAdFiEE8EBSsNrXNI3Zy9iSSwVBlp6y/+AFAmpPOMAACgkQSwVBlp6y
-/+CfehAAypzWg7fI2EBOjytLLVCSWRQ3clb9ChKszcpjRSbKCrzh7YY9HycnO7wk
-fY+IXdfeq8x5/dRwDrRpaL/DWDccqxaVt05caDWdFYN3Tjb9BIhXVrO+GnpZQWOC
-BrEF2hcUCC6gpSV3EdJpwggL7tR9+iBAjba7xir+tNBLpTa/yqh4XGq3nQRBInK7
-7sUaCy0yl/I6A4hinnPKvm1tCCinT97rW/aSYmQcHfeBRrjj06998fzRoEgLyOmG
-p4DocQG+ew+G5/1bdhyx7x/bWEMNkWy8v/iIW0YOadI6rxmxyLhHziBgjDu3Frwf
-wjTY4NxFBao8iMOIjo6AYTn7AqREnuF5WXOQA6jvilPiTQ2xRFmT5EajRT65rxLh
-Vpd6U93uf59/cDeaGzQFrcvl1Ic0qDN4auTz72+qVKZcakg/ZRAZBsRIYQdgcRrw
-icznWTl00+eQA5l/sMOxdn7sjpoHS8w3O2dfyHH+6USMQC4T2xbAslkvj4LTlo4a
-68GJlrJztWhjkfV5onF+djsK3kf8/jKRKN1X7DhSZubq2cQO1Ekx6d9hY8cSzKOE
-IaD1I6Uz3noT9MCBEulMmIrvL6qasZNTM1CfjpyUoJHs2vvPjlgrX9ceHD221HKo
-eDXUzsBfN+7Oi4LX9lx8q51zNaBO7Lh4l1vJWUd1ga4n8/q/kQI=
-=r2N8
+iQIzBAEBCgAdFiEE8EBSsNrXNI3Zy9iSSwVBlp6y/+AFAmpPQA4ACgkQSwVBlp6y
+/+AIvw/8CLMe7z2YyGcgYngFVirnssc8C9h7YtdknNiH1XVaYIPFLXgN/E3Wefll
+F2413P6veMMPuzFX5zi6YlT1y/xRD4rpPUUyDRFh/OsNinD9S2umwFO2ZUhctodb
+srj4gBDloR2efE8+FchU/Z8vCkTWzR8F6nPuyz2gsTzv1zBHu6X0oyOc1XbqPHgP
+bPudHsDsjUp+PRClEFwXNufmIGFTJVfY4U59WMkqIuNsKEul0/5BfNUcZQDu3Y/o
+WNZskWQkK9fLyybefYa7UWyPk9EcvKfm099B7tlBKt8xm0/bRo1F2QjRLUvzeBh8
+dOZfHuR+HuXdlEc9DeaxyXpPt2ppWHEjkPM9k/2Mxn9RJ0+VGGdYQiCmrQeyXx+0
+XCUCOXveo60yzjDj/GahMSk7A7JrCYkoqXcju2FKQWr/llRZn0k0450bLqoDbfKP
+dm4hRBcCj2ttV0QD74G7gO08SY55p+c0n/rhQ/qXTfenVXfeNVPbwB29+BUHERsN
+4wrQRxGu5X1xql4H6bPeaZbv6t6wi1LHTdkAAw/Ho91+xnDPKBBPsLuKzJPGxVdL
+STzSb6Fm4lyTDoOTcSU+FXOQ8008CTq0gvilJ1y9w3Fq5WpcsMr05tC76S1rslkh
+EQuYu80+JcjilMobkIwGZc4YOH2wU3POwhqcGDhuinMadahn2lc=
+=6FGO
 -----END PGP SIGNATURE-----
