@@ -1,14 +1,14 @@
 Package: spedyctl
-Version: 0.1.6-1
+Version: 0.1.7-1
 Architecture: amd64
 Maintainer: Phase Lock Labs
 Installed-Size: 2608
 Depends: libc6 (>= 2.34), libudev1 (>= 183), udev
-Filename: pool/main/s/spedyctl/spedyctl_0.1.6-1_amd64.deb
-Size: 854540
-MD5sum: 986102b104aedd628cb9df0f12cf7bc2
-SHA1: 02d124b70b4d8edd1e50858f7d924bca06947680
-SHA256: 8a50055eb306074f44104e12a4fc71cd1a610dbc4ec1a146059294bb12d29966
+Filename: pool/main/s/spedyctl/spedyctl_0.1.7-1_amd64.deb
+Size: 854128
+MD5sum: 49f0157b8eca503d7c0a352d4a393f50
+SHA1: cba9737dc471bf200aac7ddc0d3cd3891de322cf
+SHA256: 3a832fefb8e521d8e2fa782a091573035eaa0ff328965f63eee6665f0508ffea
 Section: utils
 Priority: optional
 Homepage: https://github.com/PhaseLockLabs/spedy-releases
